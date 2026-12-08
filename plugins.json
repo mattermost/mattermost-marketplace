@@ -38655,6 +38655,190 @@
     "updated_at": "2025-03-20T18:48:16.769735546Z"
   },
   {
+    "homepage_url": "https://github.com/mattermost/mattermost-plugin-mscalendar",
+    "icon_data": "data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyMiAyMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+T3V0bG9vayBDYWxlbmRhcjwvdGl0bGU+PHBhdGggZD0iTTIgN0wxMC42NDExIDYuMDM5ODhDMTAuODc5NiA2LjAxMzM3IDExLjEyMDQgNi4wMTMzNyAxMS4zNTg5IDYuMDM5ODhMMjAgN1YxNi43NUMyMCAxOC41NDQ5IDE4LjU0NDkgMjAgMTYuNzUgMjBINS4yNUMzLjQ1NTA4IDIwIDIgMTguNTQ0OSAyIDE2Ljc1VjdaIiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMV81MjApIi8+PHBhdGggZD0iTTIgNS4yNUMyIDMuNDU1MDcgMy40NTUwNyAyIDUuMjUgMkgxNi43NUMxOC41NDQ5IDIgMjAgMy40NTUwNyAyMCA1LjI1VjdIMlY1LjI1WiIgZmlsbD0idXJsKCNwYWludDFfbGluZWFyXzFfNTIwKSIvPjxnIGZpbHRlcj0idXJsKCNmaWx0ZXIwX2RkXzFfNTIwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02Ljc1IDkuNUM2LjA1OTY0IDkuNSA1LjUgMTAuMDU5NiA1LjUgMTAuNzVDNS41IDExLjQ0MDQgNi4wNTk2NCAxMiA2Ljc1IDEyQzcuNDQwMzYgMTIgOCAxMS40NDA0IDggMTAuNzVDOCAxMC4wNTk2IDcuNDQwMzYgOS41IDYuNzUgOS41Wk02Ljc1IDEzLjVDNi4wNTk2NCAxMy41IDUuNSAxNC4wNTk2IDUuNSAxNC43NUM1LjUgMTUuNDQwNCA2LjA1OTY0IDE2IDYuNzUgMTZDNy40NDAzNiAxNiA4IDE1LjQ0MDQgOCAxNC43NUM4IDE0LjA1OTYgNy40NDAzNiAxMy41IDYuNzUgMTMuNVpNOS43NSAxMC43NUM5Ljc1IDEwLjA1OTYgMTAuMzA5NiA5LjUgMTEgOS41QzExLjY5MDQgOS41IDEyLjI1IDEwLjA1OTYgMTIuMjUgMTAuNzVDMTIuMjUgMTEuNDQwNCAxMS42OTA0IDEyIDExIDEyQzEwLjMwOTYgMTIgOS43NSAxMS40NDA0IDkuNzUgMTAuNzVaTTExIDEzLjVDMTAuMzA5NiAxMy41IDkuNzUgMTQuMDU5NiA5Ljc1IDE0Ljc1QzkuNzUgMTUuNDQwNCAxMC4zMDk2IDE2IDExIDE2QzExLjY5MDQgMTYgMTIuMjUgMTUuNDQwNCAxMi4yNSAxNC43NUMxMi4yNSAxNC4wNTk2IDExLjY5MDQgMTMuNSAxMSAxMy41Wk0xNCAxMC43NUMxNCAxMC4wNTk2IDE0LjU1OTYgOS41IDE1LjI1IDkuNUMxNS45NDA0IDkuNSAxNi41IDEwLjA1OTYgMTYuNSAxMC43NUMxNi41IDExLjQ0MDQgMTUuOTQwNCAxMiAxNS4yNSAxMkMxNC41NTk2IDEyIDE0IDExLjQ0MDQgMTQgMTAuNzVaIiBmaWxsPSJ1cmwoI3BhaW50Ml9saW5lYXJfMV81MjApIi8+PC9nPjxkZWZzPjxmaWx0ZXIgaWQ9ImZpbHRlcjBfZGRfMV81MjAiIHg9IjQuODMzMzMiIHk9IjkuMTY2NjciIHdpZHRoPSIxMi4zMzMzIiBoZWlnaHQ9IjcuODMzMzMiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUNvbG9yTWF0cml4IGluPSJTb3VyY2VBbHBoYSIgdHlwZT0ibWF0cml4IiB2YWx1ZXM9IjAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDEyNyAwIiByZXN1bHQ9ImhhcmRBbHBoYSIvPjxmZU9mZnNldCBkeT0iMC4zMzMzMzMiLz48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIwLjMzMzMzMyIvPjxmZUNvbG9yTWF0cml4IHR5cGU9Im1hdHJpeCIgdmFsdWVzPSIwIDAgMCAwIDAuMDE1Njg2MyAwIDAgMCAwIDAuMjg2Mjc1IDAgMCAwIDAgMC44MTE3NjUgMCAwIDAgMC4zMiAwIi8+PGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJlZmZlY3QxX2Ryb3BTaGFkb3dfMV81MjAiLz48ZmVDb2xvck1hdHJpeCBpbj0iU291cmNlQWxwaGEiIHR5cGU9Im1hdHJpeCIgdmFsdWVzPSIwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAxMjcgMCIgcmVzdWx0PSJoYXJkQWxwaGEiLz48ZmVPZmZzZXQgZHk9IjAuMDY2NjY2NyIvPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjAuMDMzMzMzMyIvPjxmZUNvbG9yTWF0cml4IHR5cGU9Im1hdHJpeCIgdmFsdWVzPSIwIDAgMCAwIDAuMDE1Njg2MyAwIDAgMCAwIDAuMjg2Mjc1IDAgMCAwIDAgMC44MTE3NjUgMCAwIDAgMC4yNCAwIi8+PGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbjI9ImVmZmVjdDFfZHJvcFNoYWRvd18xXzUyMCIgcmVzdWx0PSJlZmZlY3QyX2Ryb3BTaGFkb3dfMV81MjAiLz48ZmVCbGVuZCBtb2RlPSJub3JtYWwiIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9ImVmZmVjdDJfZHJvcFNoYWRvd18xXzUyMCIgcmVzdWx0PSJzaGFwZSIvPjwvZmlsdGVyPjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8xXzUyMCIgeDE9IjExIiB5MT0iMjAiIHgyPSIxMSIgeTI9IjguMzMzMzMiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjMDA5MUVCIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM0RDQkZGIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MV9saW5lYXJfMV81MjAiIHgxPSIxMC4zNTcxIiB5MT0iLTAuMjUiIHgyPSIyMC42NTUyIiB5Mj0iMTIuOTkwNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMwMDc4RDQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMDY4QzYiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQyX2xpbmVhcl8xXzUyMCIgeDE9IjExIiB5MT0iOS41IiB4Mj0iMTEiIHkyPSIxNiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiNFQkZCRkYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNCREYyRkYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K",
+    "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-mscalendar-v2.1.0.tar.gz",
+    "release_notes_url": "https://github.com/mattermost/mattermost-plugin-mscalendar/releases/tag/v2.1.0",
+    "hosting": "",
+    "author_type": "mattermost",
+    "release_stage": "production",
+    "enterprise": false,
+    "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsQEGkACgkQ0bVLR6XO/sQ0tg/8DNZxI0TL4KxBH4hpCsbTw/f5c3lFX0Xk8B0+XNLvVtqd9C6BTXG30KYxx+vhmn7tsBKYma/wM2mShgCa8k6Ccr84oJvLxt20eoubNYFdlYI4/kdAn8zfZa+YNJakzZOypWXCYPkBw9VbeqcZxbXJWoyOgKTOv8OkKGjwnbNpV3HjbpDY7hUE75oDr5Ag0r0OvhbqHqU2SmcHRokBFIGVzhZ6CgAr82A4R9Inz895+oqapdYbNpNbSq0/MbzE0wtosV6PQioLUoCYB/luKxh+ajDNv2qrUQb4XjMDuaxzj89kZ7rKQEaFOxK9gHMOlRPQnEzIA0fsCWP3zjFXTGJVL1EuDCOIqwQ1304ikI0aqXGbg0QMm/ke26IQfGkRa3dkyH0F77MqzXgZ8HdMPKdSFcdgU0LRkfANFWge8IImYsEQEg8mPo85J290z3bPYsMr9msg4PZu5BSQ7PuW4dFTABqmjw64R7zy4i2U1hpHBHhLp+gtgj5/c7t5/xzd50/uj4w96c4VQqp/rX3t9fLFkTmpb9+2NUJ0sYuyXJZROUXjpSo7xfh3+HS5aezCZpoH315wmKmkaxwxXephR6gacUABDXZtDkzScZMhi3Xrybk/UXTsz37VdxAKaPXejxlkdBAM8mfF4kUVC2K+s01IPFqCGnAG++KV5Q76uportq0=",
+    "repo_name": "mattermost-plugin-mscalendar",
+    "manifest": {
+      "id": "com.mattermost.mscalendar",
+      "name": "Microsoft Calendar",
+      "description": "Microsoft Calendar Integration",
+      "homepage_url": "https://github.com/mattermost/mattermost-plugin-mscalendar",
+      "support_url": "https://github.com/mattermost/mattermost-plugin-mscalendar/issues",
+      "release_notes_url": "https://github.com/mattermost/mattermost-plugin-mscalendar/releases/tag/v2.1.0",
+      "icon_path": "assets/profile-mscalendar.svg",
+      "version": "2.1.0",
+      "min_server_version": "12.0.0",
+      "server": {
+        "executables": {
+          "darwin-amd64": "server/dist/plugin-darwin-amd64",
+          "darwin-arm64": "server/dist/plugin-darwin-arm64",
+          "linux-amd64": "server/dist/plugin-linux-amd64",
+          "linux-arm64": "server/dist/plugin-linux-arm64",
+          "windows-amd64": "server/dist/plugin-windows-amd64.exe"
+        },
+        "executable": ""
+      },
+      "webapp": {
+        "bundle_path": "webapp/dist/main.js"
+      },
+      "settings_schema": {
+        "header": "",
+        "footer": "",
+        "settings": [
+          {
+            "key": "AdminUserIDs",
+            "display_name": "Admin User IDs:",
+            "type": "text",
+            "help_text": "List of users authorized to administer the plugin in addition to the System Admins. Must be a comma-separated list of user IDs.\n \n User IDs can be found in **System Console > User Management > Users**. Select the user's name, and the ID is displayed in the top-right corner of the banner.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "AdminLogLevel",
+            "display_name": "Copy plugin logs to admins, as bot messages:",
+            "type": "dropdown",
+            "help_text": "Select the log level.",
+            "placeholder": "",
+            "default": "none",
+            "options": [
+              {
+                "display_name": "None",
+                "value": "none"
+              },
+              {
+                "display_name": "Debug",
+                "value": "debug"
+              },
+              {
+                "display_name": "Info",
+                "value": "info"
+              },
+              {
+                "display_name": "Warning",
+                "value": "warn"
+              },
+              {
+                "display_name": "Error",
+                "value": "error"
+              }
+            ],
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "AdminLogVerbose",
+            "display_name": "Display full context for each admin log message:",
+            "type": "bool",
+            "help_text": "",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "EnableExperimentalUI",
+            "display_name": "Enable Experimental Calendar UI:",
+            "type": "bool",
+            "help_text": "When true, a calendar sidebar and channel header button are registered in the Mattermost UI. This feature is experimental and may change in future releases.",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "OAuth2TenantType",
+            "display_name": "Microsoft Cloud:",
+            "type": "dropdown",
+            "help_text": "The Microsoft cloud that hosts your Entra ID tenant and Microsoft 365. Choose **Commercial** for the global cloud and for GCC; choose **GCC High** or **DoD** for US Government tenants that sign in at login.microsoftonline.us.",
+            "placeholder": "",
+            "default": "commercial",
+            "options": [
+              {
+                "display_name": "Commercial (includes GCC)",
+                "value": "commercial"
+              },
+              {
+                "display_name": "GCC High",
+                "value": "gcch"
+              },
+              {
+                "display_name": "DoD",
+                "value": "dod"
+              }
+            ],
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "OAuth2Authority",
+            "display_name": "Azure Directory (tenant) ID:",
+            "type": "text",
+            "help_text": "Directory (tenant) ID.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "OAuth2ClientId",
+            "display_name": "Azure Application (client) ID:",
+            "type": "text",
+            "help_text": "Microsoft Office Client ID.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "OAuth2ClientSecret",
+            "display_name": "Microsoft Office Client Secret:",
+            "type": "text",
+            "help_text": "Microsoft Office Client Secret.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "OAuth2ForceConsent",
+            "display_name": "Force OAuth2 consent prompt:",
+            "type": "bool",
+            "help_text": "When true, users are always prompted for consent during OAuth2 authorization. Set to false if your Azure/Entra configuration requires admin consent for registered applications and non-admin users are encountering authorization errors.",
+            "placeholder": "",
+            "default": true,
+            "hosting": "",
+            "secret": false
+          }
+        ],
+        "sections": null
+      }
+    },
+    "platforms": {
+      "linux-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-mscalendar-v2.1.0-linux-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsQEGkACgkQ0bVLR6XO/sS/sw/9GmUer+gpVciqOBsMkSnR7t8sgRG86PMy0od4wH4nppe0KJLdnEdEqEZDT34t7QkByt+5+miF7BxOMcRH1feKeeGgllYBtiIC4h5aZU9B8bggIzJ1RSDdWv5n1t0Ga8i18IV0ediHgE2uQX6arzA35aYo39A6Y4kzccjY+OPVneawFXbnWwoJeMU/a3m8cMAnW84knLI+5xd2Zjir/LiWMldf7sPsgRL7nQGHLjP4o/hvu5zOLhkXCRSS+96zwh4NvKJ7PQ2eU9JOm2RqOqtuvs+kbgDzZ1L0RYdeSop+V/KJCjkeD9Uc9VJ5kJ5c5ViIZCUmZfv4Zfanhp2G0WTWEhek8nU3QEwHKDgeNta0AKQwvGcWza1fhF/iliEtlGffnfV0CJ0vyX+vxtn6z1BsZDTzgnnUobsJG2Q94n99iAat1gklN9FqDdH/TQbQhGHGMGT4jSbeNoEuOTwvO/oDMFU+V5aY6+KxmsVtAxM6FhmbTUCzwyhVz2c7eEFwc4v/+8qVIVpLEwTWC90WKAv8+FrZnFcL/SAkbAOJsBIyQbWxrncFw4PI4Ms5UIlRlJulP9J7LrPVTJXr0QjShfvHAN/qFz1LUDx0QXcdF9bMzF/KDhJhIxpWpRszR80fYrsAgJCxMiaBzB4pHq6CpS0RVZqDy6OV7k/CHP1HXQUCUIU="
+      },
+      "darwin-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-mscalendar-v2.1.0-darwin-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsQEGgACgkQ0bVLR6XO/sSMMA/+MuaQ+l+52dZzH7LxRUNJJWgO6JnbjMwV0MlhiX13xaEphVO8KUAc1kKVuuqfhPHWm0UE61SF9GbcPXnxH/otXBG3lm+xGlWBMaNRdx2+qBqYuQH4UDl5oSOse4jhak31qyxKQdUjptsYiv3EWeLxUTgmqLtlbWYILb/tbB8fZ4jzc/C9jiP+dbLQ915VybQhNoktca9CpDrLAo0X+OeLLqw4WkrsuMmOI48AzHT7A4Ewfk0q+HnWwsoW+1Vr1K2iDRPXaHm89m4ckCNOZ/kJpMIAGk4jegEHiOu2ZXJCgAd9m8CTp3pY01cFMza1KU2+Nf+oskVWb449fdSDfxXMr0OWabdjH2ypTT5KbA4qiVEndcftWAd5tyIug3IjHyRXF2elyxhCJGkKnoIjDUKG+T0AutDKk+3au3pXShpXAOXXI9l6ULHnPSfvbvK5FedpZUiKFHBNyET5ygkmXRUrF1JCj8+aiLFhq8RUKwQy8Kseg0HLVXucs7dyHCPwdYdzsemlHbI72nMxUuZ88fTwXAHM6/g0iNt4+RArJmB/hL0nV/bsF6aKqaYm84x9B8YdHRoexFX79Q5aX6UKV8ydz4uE8sPSMb2+kNn5AHDIUjeKaKt5PUZEKjTA3ffOS7M6StyRUYS1IhENDrsnofdhAQp/CXrYDQhDre7a3MXB1GA="
+      },
+      "windows-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-mscalendar-v2.1.0-windows-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsQEGkACgkQ0bVLR6XO/sTALA/9FNOkvZTHSMDqLxh6EvJeeeGCsWXujtXRZk1ZLazWHO6zzdPUOAwdAHCacc4j6WXos81ahDZVcXB+9ZA8jf2xgLeGb7pVA++ti+FeIvjBH4E6tL/+3Kequnz0RKHBGOC7QyAE2IT2TGkP7lf5nj9GUpQSmrZdjxn4gQxZfByQCFc7/zoWa0Ce4u2fXEKFVh75ZDJLycGQ7W9vPOz1PRn9eUpPWqttyvMsj8XHI2BmX992lK9Hgwn/okvSyeMRYKOxSL1b7gYLmUdTsYbylUetfd0ai3gy+smhvUT4PagCJN1Eq50kdN2ZM/iXoXYkI85IEoT3r0R0Nf2PdVKrlWDRaVP13kDjw+szfGyJqsYkCsNvCCWWIQ/TwnvkMiuxPlbyi7styBwo6ep0MRe3S6hA4ZgI/otauAvuVaSqcQP2I+GABSnO9OauZlDSY9HwkM1ruoorxYvsgqXqlbNAwzHTaRT0FQWAtMqCBzMEO3VJ8ou3feoajkPILhQlU8ZsxMOo/YEFGSqxUgLg0ZxGtN027Qjkp9A+rzYC1SNdHcGT/XwFvS4U4HjaLDPX88g7T+xlzAVumfnpLZPKraWWouFFNXHPeOQU34erT2Pypx1tQo+8lXUdKczuA5oBiZ8emv9u32W2TLMgf5UZGMnuSPITe6vpgB1mNz37sybAsOpkoHw="
+      }
+    },
+    "updated_at": "2026-12-02T13:23:26.774443Z"
+  },
+  {
     "homepage_url": "https://mattermost.com/pl/mattermost-plugin-mscalendar",
     "icon_data": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgdmlld0JveD0iMCAwIDQwMCA0MDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMCkiPgo8cGF0aCBkPSJNMTMxLjU4OSAxNjUuMDExQzEyNC41MSAxNjUuMDExIDExOC44NjkgMTY4LjMzOCAxMTQuNzA0IDE3NC45NzlDMTEwLjUzOSAxODEuNjIgMTA4LjQ1MSAxOTAuNDEzIDEwOC40NTEgMjAxLjM1NkMxMDguNDUxIDIxMi40NjMgMTEwLjUzOSAyMjEuMjQzIDExNC43MDQgMjI3LjY5NkMxMTguODY5IDIzNC4xNjIgMTI0LjMzNSAyMzcuMzc3IDEzMS4wODggMjM3LjM3N0MxMzguMDU1IDIzNy4zNzcgMTQzLjU4MyAyMzQuMjM3IDE0Ny42NiAyMjcuOTU5QzE1MS43MzggMjIxLjY4IDE1My43ODkgMjEyLjk2MyAxNTMuNzg5IDIwMS44MTlDMTUzLjc4OSAxOTAuMiAxNTEuODEzIDE4MS4xNTggMTQ3Ljg0OCAxNzQuNjkxQzE0My44ODMgMTY4LjIzOCAxMzguNDY4IDE2NS4wMTEgMTMxLjU4OSAxNjUuMDExWiIgZmlsbD0iIzAwNzJDNiIvPgo8cGF0aCBkPSJNMzMuMDMyNyA3Mi41MjExVjMyNy4zNTJMMjI2Ljg5MiAzNjhWMzVMMzMuMDMyNyA3Mi41MjExVjcyLjUyMTFaTTE2Mi43NTYgMjQzLjAxN0MxNTQuNTY0IDI1My43OTggMTQzLjg4MyAyNTkuMjAxIDEzMC43IDI1OS4yMDFDMTE3Ljg1NSAyNTkuMjAxIDEwNy40IDI1My45NzMgOTkuMzA3NSAyNDMuNTNDOTEuMjI4IDIzMy4wNzQgODcuMTc1NyAyMTkuNDY2IDg3LjE3NTcgMjAyLjY4MkM4Ny4xNzU3IDE4NC45NTkgOTEuMjc4IDE3MC42MjYgOTkuNDk1MSAxNTkuNjgzQzEwNy43MTIgMTQ4LjczOSAxMTguNTkzIDE0My4yNjEgMTMyLjEzOSAxNDMuMjYxQzE0NC45MzMgMTQzLjI2MSAxNTUuMjg5IDE0OC40ODkgMTYzLjE4MSAxNTguOTdDMTcxLjA4NSAxNjkuNDUxIDE3NS4wMzggMTgzLjI1OCAxNzUuMDM4IDIwMC40MDZDMTc1LjA1IDIxOC4wMjggMTcwLjk0OCAyMzIuMjM2IDE2Mi43NTYgMjQzLjAxN1oiIGZpbGw9IiMwMDcyQzYiLz4KPHJlY3QgeD0iMjYzIiB5PSIxNTgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMyIgZmlsbD0iIzAwNzJDNiIvPgo8cmVjdCB4PSIyOTEiIHk9IjE1OCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIzIiBmaWxsPSIjMDA3MkM2Ii8+CjxyZWN0IHg9IjMxOSIgeT0iMTU4IiB3aWR0aD0iMjIiIGhlaWdodD0iMjMiIGZpbGw9IiMwMDcyQzYiLz4KPHJlY3QgeD0iMjM1IiB5PSIxODgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMyIgZmlsbD0iIzAwNzJDNiIvPgo8cmVjdCB4PSIyNjMiIHk9IjE4OCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIzIiBmaWxsPSIjMDA3MkM2Ii8+CjxyZWN0IHg9IjI5MSIgeT0iMTg4IiB3aWR0aD0iMjIiIGhlaWdodD0iMjMiIGZpbGw9IiMwMDcyQzYiLz4KPHJlY3QgeD0iMzE5IiB5PSIxODgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMyIgZmlsbD0iIzAwNzJDNiIvPgo8cmVjdCB4PSIyMzUiIHk9IjIxOCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIzIiBmaWxsPSIjMDA3MkM2Ii8+CjxyZWN0IHg9IjI2MyIgeT0iMjE4IiB3aWR0aD0iMjIiIGhlaWdodD0iMjMiIGZpbGw9IiMwMDcyQzYiLz4KPHJlY3QgeD0iMjkxIiB5PSIyMTgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMyIgZmlsbD0iIzAwNzJDNiIvPgo8cmVjdCB4PSIzMTkiIHk9IjIxOCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIzIiBmaWxsPSIjMDA3MkM2Ii8+CjxyZWN0IHg9IjIzNSIgeT0iMjQ4IiB3aWR0aD0iMjIiIGhlaWdodD0iMjMiIGZpbGw9IiMwMDcyQzYiLz4KPHJlY3QgeD0iMjYzIiB5PSIyNDgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMyIgZmlsbD0iIzAwNzJDNiIvPgo8cmVjdCB4PSIyOTEiIHk9IjI0OCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIzIiBmaWxsPSIjMDA3MkM2Ii8+CjwvZz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMzQgMTA3SDM1NEMzNTkuNTIzIDEwNyAzNjQgMTExLjQ3NyAzNjQgMTE3VjE0OVYyNjJWMjc5VjI4MkMzNjQgMjg3LjUyMyAzNTkuNTIzIDI5MiAzNTQgMjkySDIzNFYyODBIMzUxVjE0OUgyMzRWMTA3WiIgZmlsbD0iIzAwNzJDNiIvPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMCI+CjxyZWN0IHdpZHRoPSIzMjkuMzYiIGhlaWdodD0iMzMzIiBmaWxsPSJ3aGl0ZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMuMDMyNyAzNSkiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K",
     "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-mscalendar-v2.0.0.tar.gz",
@@ -46159,6 +46343,223 @@
   {
     "homepage_url": "https://github.com/mattermost/mattermost-plugin-jira",
     "icon_data": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNzMuMjcgNzUuNzYiPjxkZWZzPjxzdHlsZT4uY2xzLTF7ZmlsbDojMjY4NGZmO30uY2xzLTJ7ZmlsbDp1cmwoI2xpbmVhci1ncmFkaWVudCk7fS5jbHMtM3tmaWxsOnVybCgjbGluZWFyLWdyYWRpZW50LTIpO308L3N0eWxlPjxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50IiB4MT0iMzQuNjQiIHkxPSIxNS4zNSIgeDI9IjE5IiB5Mj0iMzAuOTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAuMTgiIHN0b3AtY29sb3I9IiMwMDUyY2MiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyNjg0ZmYiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50LTIiIHgxPSIzOC43OCIgeTE9IjYwLjI4IiB4Mj0iNTQuMzkiIHkyPSI0NC42NyIgeGxpbms6aHJlZj0iI2xpbmVhci1ncmFkaWVudCIvPjwvZGVmcz48dGl0bGU+SmlyYSBTb2Z0d2FyZS1pY29uLWJsdWU8L3RpdGxlPjxnIGlkPSJMYXllcl8yIiBkYXRhLW5hbWU9IkxheWVyIDIiPjxnIGlkPSJCbHVlIj48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik03Mi40LDM1Ljc2LDM5LjgsMy4xNiwzNi42NCwwaDBMMTIuMSwyNC41NGgwTC44OCwzNS43NkEzLDMsMCwwLDAsLjg4LDQwTDIzLjMsNjIuNDIsMzYuNjQsNzUuNzYsNjEuMTgsNTEuMjJsLjM4LS4zOEw3Mi40LDQwQTMsMywwLDAsMCw3Mi40LDM1Ljc2Wk0zNi42NCw0OS4wOGwtMTEuMi0xMS4yLDExLjItMTEuMiwxMS4yLDExLjJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMzYuNjQsMjYuNjhBMTguODYsMTguODYsMCwwLDEsMzYuNTYuMDlMMTIuMDUsMjQuNTksMjUuMzksMzcuOTMsMzYuNjQsMjYuNjhaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNDcuODcsMzcuODUsMzYuNjQsNDkuMDhhMTguODYsMTguODYsMCwwLDEsMCwyNi42OGgwTDYxLjIxLDUxLjE5WiIvPjwvZz48L2c+PC9zdmc+",
+    "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.1.1.tar.gz",
+    "release_notes_url": "https://github.com/mattermost/mattermost-plugin-jira/releases/tag/v5.1.1",
+    "hosting": "",
+    "author_type": "mattermost",
+    "release_stage": "production",
+    "enterprise": false,
+    "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsSv/8ACgkQ0bVLR6XO/sQ35xAAjml6g1nKo2hBvwQM090Ww+FrTm5xrwMoohz+CCrl86Ry77tzRdURDDdoe2BG6kHkxd1o0AvbQ/icFOuhbsbAnUn+JSDXq09667fbTx7RmyciyjgCIn5nKc8dEOYeQ6NH892gEPlk7vFSBCn4unKDtudzu4HvdjOpFIqVO4q5osuxQk5aF8H0yHbJdoMa9ilMHoDh1xU7riJgmQuEXRf3iyF2b4d0sv32n3f62CC8tG/yEZ/hJFo0tewpasPQvKe5dBU49G9AS4j4qXPYQDa6T/u662QLjZPY7+3Lxq0fUXZWI/irISKQyGFyQ6YeLr758p2S2LxiQQh+paA83PhOiW1oZHXoXq6FjrOmdN8qaMhYPgYIvLr28KQYOrc8A6kHp+BRjY/KxOyUbK+5+cOtYPzPTP/2G9rmnYZqlVkD+imXi8ODqIoXZKXsJZnAl6XoL7mjcV+22PRN+x0lWteSWZVp4hfL/3kx8+vGf09GEToHjPaP0PZooCvIaITJakpHU5H4YWzBk1yHZrV8oqMTuKX59xTtyNF2+OOF3sN3Yxh6sOIAoY0ElEFRFoKSaB+G8syTIcIXCE1bciN6NmQdsDTAVCwd2HeQcUQfb0a+VZC5lkXMg6HQbKh1vISW3cIDqdDum6VQu+Va3rj5A+kVXMh1t9sZU4i9x3qgDL0pw1M=",
+    "repo_name": "mattermost-plugin-jira",
+    "manifest": {
+      "id": "jira",
+      "name": "Jira",
+      "description": "Atlassian Jira plugin for Mattermost.",
+      "homepage_url": "https://github.com/mattermost/mattermost-plugin-jira",
+      "support_url": "https://github.com/mattermost/mattermost-plugin-jira/issues",
+      "release_notes_url": "https://github.com/mattermost/mattermost-plugin-jira/releases/tag/v5.1.1",
+      "icon_path": "assets/icon.svg",
+      "version": "5.1.1",
+      "min_server_version": "12.0.0",
+      "server": {
+        "executables": {
+          "darwin-amd64": "server/dist/plugin-darwin-amd64",
+          "darwin-arm64": "server/dist/plugin-darwin-arm64",
+          "linux-amd64": "server/dist/plugin-linux-amd64",
+          "linux-arm64": "server/dist/plugin-linux-arm64",
+          "windows-amd64": "server/dist/plugin-windows-amd64.exe"
+        },
+        "executable": ""
+      },
+      "webapp": {
+        "bundle_path": "webapp/dist/main.js"
+      },
+      "settings_schema": {
+        "header": "Please refer to the '/jira' command [**documentation**](https://mattermost.com/pl/integrate/jira-admin-setup) to further configure the Jira plugin.",
+        "footer": "Please refer to the '/jira' command [**documentation**](https://mattermost.com/pl/integrate/jira-admin-setup) to further configure the Jira plugin. Specifically, ['/jira instance [un-]install'](https://mattermost.com/pl/integrate/jira-admin-setup) and ['/jira webhook'](https://mattermost.com/pl/integrate/configure-webhooks-in-jira).",
+        "settings": [
+          {
+            "key": "EnableJiraUI",
+            "display_name": "Allow users to attach and create Jira issues in Mattermost:",
+            "type": "bool",
+            "help_text": "When **false**, users cannot attach and create Jira issues in Mattermost. Does not affect Jira webhook notifications. Select **false** then disable and re-enable this plugin in **System Console > Plugins > Plugin Management** to reset the plugin state for all users. \n \n When **true**, install this plugin to your Jira instance with '/jira install' to allow users to create and manage issues across Mattermost channels. See [documentation](https://about.mattermost.com/default-jira-plugin-link-application) to learn more.",
+            "placeholder": "",
+            "default": true,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "secret",
+            "display_name": "Webhook Secret:",
+            "type": "generated",
+            "help_text": "The secret used to authenticate the webhook to Mattermost.",
+            "regenerate_help_text": "Regenerates the secret for the webhook URL endpoint. Regenerating the secret invalidates your existing Jira integrations.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "RolesAllowedToEditJiraSubscriptions",
+            "display_name": "Mattermost Roles Allowed to Edit Jira Subscriptions:",
+            "type": "radio",
+            "help_text": "Mattermost users who can subscribe channels to Jira tickets.",
+            "placeholder": "",
+            "default": "system_admin",
+            "options": [
+              {
+                "display_name": "All users",
+                "value": "users"
+              },
+              {
+                "display_name": "Users who can manage channel settings",
+                "value": "channel_admin"
+              },
+              {
+                "display_name": "Users who can manage teams",
+                "value": "team_admin"
+              },
+              {
+                "display_name": "System Admins",
+                "value": "system_admin"
+              }
+            ],
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "GroupsAllowedToEditJiraSubscriptions",
+            "display_name": "Jira Groups Allowed to Edit Jira Subscriptions:",
+            "type": "text",
+            "help_text": "Comma separated list of Group Names. List the Jira user groups who can create subscriptions. If none are specified, any Jira user can create a subscription. Jira groups restrictions are only applicable for a legacy instance installed on Jira 2.4 or earlier.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "SecurityLevelEmptyForJiraSubscriptions",
+            "display_name": "Default Subscription Security Level to Empty:",
+            "type": "bool",
+            "help_text": "Subscriptions will only include issues that have a security level assigned if the appropriate security level has been included as a filter",
+            "placeholder": "",
+            "default": true,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "JiraAdminAdditionalHelpText",
+            "display_name": "Additional Help Text to be shown with Jira Help:",
+            "type": "text",
+            "help_text": "Additional Help Text to be shown to the user along with the output of '/jira help' command.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "HideDecriptionComment",
+            "display_name": "Hide issue descriptions and comments:",
+            "type": "bool",
+            "help_text": "Hide detailed issue descriptions and comments from Subscription and Webhook messages",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "EnableAutocomplete",
+            "display_name": "Enable slash command autocomplete:",
+            "type": "bool",
+            "help_text": "Autocomplete guides users through the available '/jira' slash commands.",
+            "placeholder": "",
+            "default": true,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "DisplaySubscriptionNameInNotifications",
+            "display_name": "Display subscription name in notifications:",
+            "type": "bool",
+            "help_text": "Display subscription name in post when a subscription posts to a channel",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "EncryptionKey",
+            "display_name": "At Rest Encryption Key:",
+            "type": "generated",
+            "help_text": "The encryption key used to encrypt stored API tokens.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "AdminAPIToken",
+            "display_name": "Admin API Token",
+            "type": "text",
+            "help_text": "Set this to get notified for comment and issue created events when the user triggering the event is not connected to Jira. This is also used for setting up autolink in the plugin.\n **Note:** This token should belong to an admin Jira account. Otherwise, the notification will not be delivered for projects that the user cannot access and autolink will not work.\n - **Jira Cloud:** use an [API token](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/) together with Admin Email below.\n - **Jira Server/Data Center:** use a [Personal Access Token](https://confluence.atlassian.com/enterprise/using-personal-access-tokens-1026032365.html). Admin Email is not required.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "AdminEmail",
+            "display_name": "Admin Email",
+            "type": "text",
+            "help_text": "**Note:** Required for Jira Cloud to set up autolink and to get notified for comment and issue created events when the user triggering the event is not connected to Jira. Not used for Jira Server/Data Center, which authenticates with the Admin API Token alone.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "ThreadedJiraCommentSubscriptionDuration",
+            "display_name": "Threaded Jira Comment Subscription Duration",
+            "type": "number",
+            "help_text": "Number of days Jira comments will be posted as threaded replies instead of a new post",
+            "placeholder": "30",
+            "default": "30",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "TeamIDs",
+            "display_name": "Team List",
+            "type": "text",
+            "help_text": "Comma separated list of team name and IDs to be used for filtering subscriptions\n**Note:** Teams provided here will be used across all configured Jira instances",
+            "placeholder": "[team-1-name](team-1-id),[team-2-name](team-2-id)",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          }
+        ],
+        "sections": null
+      }
+    },
+    "platforms": {
+      "linux-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.1.1-linux-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsSv/4ACgkQ0bVLR6XO/sRwgg/+JVErbAMs6fDIubKIIApdjzGtQ4J74U6hRHRPeerU7gTNeU/D+HePFljvS3YXieK91OqxD0Vf5l7Az76s0IcpUpD6zRnuf7C/qBcEHBqjzBxwUibKmGRP+lnG380vf4BVje9hYwJZ6LuIFwM7jxTaBwSk4DvY81ryox1xGrYoP+3p9AmvpgcSJLxmobufagJrrDwdJ0S3bOjprv+8z47nH1R1QHrz7zO3lUd80cf/6e2/rNP34umWwyLfwyZUuTIy0mEo7BfcE8yvtkb1mPtpJh+aT+WSNSXYsMY3SVIJQTh0o+6i4xIx5HgQeZU1b8TnAq8Jeofaxd1bOAcZrEocqmGbOTkVMXrjHC2/ZwedHDj8uty+9TU3UuTxYPB2NNRM1KwLp4v+kY6qfqLw+AmllwiTOzfoYGeEeYsaQWjKaFbLL3PMTGXLNSGGygjAE2xPNB4KFQn0HmYdEi89ChMgcCzIzv5Y+O3nkzFHyZrp0SzssrQPHzxBHsNvFDDl8mh3fkNuWhDiZEsqqXW6p5MJSC1g6zJUh/zSQZ5BVbElwhyzZuPrlVRsNoNe5oaR1rXvpVsxzcgPKCgIEpkFn73Wqkvc5ZmrM1Pk08hmCR4oUqk4hJ7hYz8eGys3HUs9+HF3sXoOJmCWvU8oihpqQtKfkV1tZ74AwBOu+KAL9zR4F1k="
+      },
+      "darwin-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.1.1-darwin-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsSv/4ACgkQ0bVLR6XO/sQ0/g//YxUqiZ7BY3IPoQEdWoPTbcNbmMID14EE5fW2SyJ2jg1Tyi/nSifETtD13ej3LQLRFt841OQUJzRW70AgvfsA6MACxh/ehv1iQ1svdROFJgdua2IR4z2ONeVOSsIAzlGIfXj4OrXfAXyprfm2/vxlgD+wtU7Yr92aEJhh36wcLXNMChWx/WgaZYnoWQQZ8R/xbChj7hkMqHbfbl8swbCT/3siMk8KZ86udCYnRcnWWsE+pdNWowqe8hyVwLiLKe7A5Vp6PE7Ql1m9NR51mkr3RBzwGVsLSM+9bpW5EqJMgLEDEiSRt2ZlBpU+vy6dTFIQcUseemFt8M4jATAJ5vwOSrbQ/7MbBazlsycFY5pKsJno2CvuuTv8jLk7mWNnTeVtKVlimKtJfG93ONS6Uk/UYSdNNfRCBn+5dinGASxy+Ks/zc6WGrxGRIjUPqts6KuHLTQWpZ4QxpY3qVtP0q/rUoDyHR9kEfnAvJ2JMnp09e+iAXywBV02PW/oyneeiiTzgXZfDMlBs0N5wIE2GMZ1ykj1Nh3nwbjLAnUkIw85BI0XzHQW1qoTzqJXgzBP6i/X935IJA/1vn7amJDDjgXpLDreC84BuhiFb803NH36PzI660wl30KXS3UDi7L7V3YOKC6y0KlE7WKj6XJOFcMsDp5WSmN/1CVDHOLJIAgnlHg="
+      },
+      "windows-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.1.1-windows-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsSv/4ACgkQ0bVLR6XO/sTe1xAAkUfVo3FIAsEK2g6aqd+7WPHp+ZBu9rNxjNV32Xs85muYrqpYZkfvNAfuDRYKZwBscj5anvHbMdrT0r65rE3I9u0/9EJtFLUL2XiZlFh5oT8QFatCoO4c1uF6CQ3juKjQk/Oikk9nCfQIcDGt2I1gYf7O2nb8LHgSUix+gCDghAbD+ySFWpPXaWnljAURrueRCwGcKc3V5q/ri/y+b+Ru1Xwl+Kj8FMyTyXOwZsv0SQ5OOqJXDK3374Lb/Wf5qCD9TIZ3TScZWd6wIiztpam/1VIMTxAf+DCPy6YqjsgPjRfL1hcFXBvk+Iv0Yc37XCnXox5OfHq3+u+xorzjSuHuxNo59OL5WnUZCmoCfWbu2QhlsLA3WiymiUt9epkSqr63mszxCi9QwbzLRJ8C3CHuREttspoRctYPAqYY73ixmv2W1ZH8HtU4fF/Cf2HrSkeA607umOEZmrnDV8r0+OhZPbGoW3pwk/Y2e9NtaBe9NF53sWbwrMUz6AgKQTBAIdfDvWfQF7E0VkfbNf/DSh4qmCxWFnj3j8z7CW7n/H2c54k5ea9VAIZVpTynuhNVtjRatohHKiAwYxiknCsCI0PwyAxvwbzWzRTX5e2mfIrN8luyg9pJ7IUxP9PiUqcqPM595SO+X5/pGwGIxMbfXvEWAbt9Q8+W0F2hiX6P+DXsztw="
+      }
+    },
+    "updated_at": "2026-12-04T13:35:14.618194Z"
+  },
+  {
+    "homepage_url": "https://github.com/mattermost/mattermost-plugin-jira",
+    "icon_data": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNzMuMjcgNzUuNzYiPjxkZWZzPjxzdHlsZT4uY2xzLTF7ZmlsbDojMjY4NGZmO30uY2xzLTJ7ZmlsbDp1cmwoI2xpbmVhci1ncmFkaWVudCk7fS5jbHMtM3tmaWxsOnVybCgjbGluZWFyLWdyYWRpZW50LTIpO308L3N0eWxlPjxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50IiB4MT0iMzQuNjQiIHkxPSIxNS4zNSIgeDI9IjE5IiB5Mj0iMzAuOTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAuMTgiIHN0b3AtY29sb3I9IiMwMDUyY2MiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyNjg0ZmYiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50LTIiIHgxPSIzOC43OCIgeTE9IjYwLjI4IiB4Mj0iNTQuMzkiIHkyPSI0NC42NyIgeGxpbms6aHJlZj0iI2xpbmVhci1ncmFkaWVudCIvPjwvZGVmcz48dGl0bGU+SmlyYSBTb2Z0d2FyZS1pY29uLWJsdWU8L3RpdGxlPjxnIGlkPSJMYXllcl8yIiBkYXRhLW5hbWU9IkxheWVyIDIiPjxnIGlkPSJCbHVlIj48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik03Mi40LDM1Ljc2LDM5LjgsMy4xNiwzNi42NCwwaDBMMTIuMSwyNC41NGgwTC44OCwzNS43NkEzLDMsMCwwLDAsLjg4LDQwTDIzLjMsNjIuNDIsMzYuNjQsNzUuNzYsNjEuMTgsNTEuMjJsLjM4LS4zOEw3Mi40LDQwQTMsMywwLDAsMCw3Mi40LDM1Ljc2Wk0zNi42NCw0OS4wOGwtMTEuMi0xMS4yLDExLjItMTEuMiwxMS4yLDExLjJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMzYuNjQsMjYuNjhBMTguODYsMTguODYsMCwwLDEsMzYuNTYuMDlMMTIuMDUsMjQuNTksMjUuMzksMzcuOTMsMzYuNjQsMjYuNjhaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNDcuODcsMzcuODUsMzYuNjQsNDkuMDhhMTguODYsMTguODYsMCwwLDEsMCwyNi42OGgwTDYxLjIxLDUxLjE5WiIvPjwvZz48L2c+PC9zdmc+",
     "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.1.0.tar.gz",
     "release_notes_url": "https://github.com/mattermost/mattermost-plugin-jira/releases/tag/v5.1.0",
     "hosting": "",
@@ -46372,6 +46773,223 @@
       }
     },
     "updated_at": "2026-10-29T13:06:32.222783Z"
+  },
+  {
+    "homepage_url": "https://github.com/mattermost/mattermost-plugin-jira",
+    "icon_data": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNzMuMjcgNzUuNzYiPjxkZWZzPjxzdHlsZT4uY2xzLTF7ZmlsbDojMjY4NGZmO30uY2xzLTJ7ZmlsbDp1cmwoI2xpbmVhci1ncmFkaWVudCk7fS5jbHMtM3tmaWxsOnVybCgjbGluZWFyLWdyYWRpZW50LTIpO308L3N0eWxlPjxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50IiB4MT0iMzQuNjQiIHkxPSIxNS4zNSIgeDI9IjE5IiB5Mj0iMzAuOTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAuMTgiIHN0b3AtY29sb3I9IiMwMDUyY2MiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyNjg0ZmYiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50LTIiIHgxPSIzOC43OCIgeTE9IjYwLjI4IiB4Mj0iNTQuMzkiIHkyPSI0NC42NyIgeGxpbms6aHJlZj0iI2xpbmVhci1ncmFkaWVudCIvPjwvZGVmcz48dGl0bGU+SmlyYSBTb2Z0d2FyZS1pY29uLWJsdWU8L3RpdGxlPjxnIGlkPSJMYXllcl8yIiBkYXRhLW5hbWU9IkxheWVyIDIiPjxnIGlkPSJCbHVlIj48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik03Mi40LDM1Ljc2LDM5LjgsMy4xNiwzNi42NCwwaDBMMTIuMSwyNC41NGgwTC44OCwzNS43NkEzLDMsMCwwLDAsLjg4LDQwTDIzLjMsNjIuNDIsMzYuNjQsNzUuNzYsNjEuMTgsNTEuMjJsLjM4LS4zOEw3Mi40LDQwQTMsMywwLDAsMCw3Mi40LDM1Ljc2Wk0zNi42NCw0OS4wOGwtMTEuMi0xMS4yLDExLjItMTEuMiwxMS4yLDExLjJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMzYuNjQsMjYuNjhBMTguODYsMTguODYsMCwwLDEsMzYuNTYuMDlMMTIuMDUsMjQuNTksMjUuMzksMzcuOTMsMzYuNjQsMjYuNjhaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNDcuODcsMzcuODUsMzYuNjQsNDkuMDhhMTguODYsMTguODYsMCwwLDEsMCwyNi42OGgwTDYxLjIxLDUxLjE5WiIvPjwvZz48L2c+PC9zdmc+",
+    "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.0.1.tar.gz",
+    "release_notes_url": "https://github.com/mattermost/mattermost-plugin-jira/releases/tag/v5.0.1",
+    "hosting": "",
+    "author_type": "mattermost",
+    "release_stage": "production",
+    "enterprise": false,
+    "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsRNeEACgkQ0bVLR6XO/sRyVxAAnFVC2ggUJBUdf99StVRHkPSqkEH3zF5LCGKX2Aji/SmEfQhC9zQ5vNQtYJV/fJ8ZX1l+dW2TbQyIBT+U/CWoccirUE8Fx0IZGD/KeiYfW0bTgBs9ZXX0+gT3rjDHiZljX694P1RlARq/BWR1b3MhDc94lLE2LCNSPC1OYOZjEZuRCRWg9VExp/8jE4PDOSg9/s6+B3p0t1srpTyB6fNstpFVSF547ADz4ol6vOCESJbkdh+HxO+M5gaF3FNpMtfB9IORzvvo2zzeUfkforeZit2KBtWuk924l1JPJISPBHSxXHmjtRcy6+9CxzxN2gtTqbtmBPSArVu0hdv1ecBUWoX6ji0TtgYCFOtMykwjt59WjIuhkQZIVHoS9JASTYc10bEDL4psxg526HE4Is3teVPbMTTJsGfpX9BndXT4FtjpsXTEm/PRrMlPvXgZO/pIiKrcylYNzol5wUDiz/hRHy76ymTzccQAzKrv4Qjdkyny194qowjZHRnKcDnNvH73vqDNx/2Cevl96ORsVM1RuhzgmKOuqiX2+yK1E4mPVN04IegpyiGLH4ONax4FLzTOQIL+hjHJEXcsBIjV5oBDYh7a8x92p58GaRrt3r2mxtDf76m0TCmB3S8+NiQvvoSIA8lNc/JVU7Ym4DsXxRM79Y8BGnuXXjkvB6WdA3X84jg=",
+    "repo_name": "mattermost-plugin-jira",
+    "manifest": {
+      "id": "jira",
+      "name": "Jira",
+      "description": "Atlassian Jira plugin for Mattermost.",
+      "homepage_url": "https://github.com/mattermost/mattermost-plugin-jira",
+      "support_url": "https://github.com/mattermost/mattermost-plugin-jira/issues",
+      "release_notes_url": "https://github.com/mattermost/mattermost-plugin-jira/releases/tag/v5.0.1",
+      "icon_path": "assets/icon.svg",
+      "version": "5.0.1",
+      "min_server_version": "12.0.0",
+      "server": {
+        "executables": {
+          "darwin-amd64": "server/dist/plugin-darwin-amd64",
+          "darwin-arm64": "server/dist/plugin-darwin-arm64",
+          "linux-amd64": "server/dist/plugin-linux-amd64",
+          "linux-arm64": "server/dist/plugin-linux-arm64",
+          "windows-amd64": "server/dist/plugin-windows-amd64.exe"
+        },
+        "executable": ""
+      },
+      "webapp": {
+        "bundle_path": "webapp/dist/main.js"
+      },
+      "settings_schema": {
+        "header": "Please refer to the '/jira' command [**documentation**](https://mattermost.com/pl/integrate/jira-admin-setup) to further configure the Jira plugin.",
+        "footer": "Please refer to the '/jira' command [**documentation**](https://mattermost.com/pl/integrate/jira-admin-setup) to further configure the Jira plugin. Specifically, ['/jira instance [un-]install'](https://mattermost.com/pl/integrate/jira-admin-setup) and ['/jira webhook'](https://mattermost.com/pl/integrate/configure-webhooks-in-jira).",
+        "settings": [
+          {
+            "key": "EnableJiraUI",
+            "display_name": "Allow users to attach and create Jira issues in Mattermost:",
+            "type": "bool",
+            "help_text": "When **false**, users cannot attach and create Jira issues in Mattermost. Does not affect Jira webhook notifications. Select **false** then disable and re-enable this plugin in **System Console > Plugins > Plugin Management** to reset the plugin state for all users. \n \n When **true**, install this plugin to your Jira instance with '/jira install' to allow users to create and manage issues across Mattermost channels. See [documentation](https://about.mattermost.com/default-jira-plugin-link-application) to learn more.",
+            "placeholder": "",
+            "default": true,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "secret",
+            "display_name": "Webhook Secret:",
+            "type": "generated",
+            "help_text": "The secret used to authenticate the webhook to Mattermost.",
+            "regenerate_help_text": "Regenerates the secret for the webhook URL endpoint. Regenerating the secret invalidates your existing Jira integrations.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "RolesAllowedToEditJiraSubscriptions",
+            "display_name": "Mattermost Roles Allowed to Edit Jira Subscriptions:",
+            "type": "radio",
+            "help_text": "Mattermost users who can subscribe channels to Jira tickets.",
+            "placeholder": "",
+            "default": "system_admin",
+            "options": [
+              {
+                "display_name": "All users",
+                "value": "users"
+              },
+              {
+                "display_name": "Users who can manage channel settings",
+                "value": "channel_admin"
+              },
+              {
+                "display_name": "Users who can manage teams",
+                "value": "team_admin"
+              },
+              {
+                "display_name": "System Admins",
+                "value": "system_admin"
+              }
+            ],
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "GroupsAllowedToEditJiraSubscriptions",
+            "display_name": "Jira Groups Allowed to Edit Jira Subscriptions:",
+            "type": "text",
+            "help_text": "Comma separated list of Group Names. List the Jira user groups who can create subscriptions. If none are specified, any Jira user can create a subscription. Jira groups restrictions are only applicable for a legacy instance installed on Jira 2.4 or earlier.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "SecurityLevelEmptyForJiraSubscriptions",
+            "display_name": "Default Subscription Security Level to Empty:",
+            "type": "bool",
+            "help_text": "Subscriptions will only include issues that have a security level assigned if the appropriate security level has been included as a filter",
+            "placeholder": "",
+            "default": true,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "JiraAdminAdditionalHelpText",
+            "display_name": "Additional Help Text to be shown with Jira Help:",
+            "type": "text",
+            "help_text": "Additional Help Text to be shown to the user along with the output of '/jira help' command.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "HideDecriptionComment",
+            "display_name": "Hide issue descriptions and comments:",
+            "type": "bool",
+            "help_text": "Hide detailed issue descriptions and comments from Subscription and Webhook messages",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "EnableAutocomplete",
+            "display_name": "Enable slash command autocomplete:",
+            "type": "bool",
+            "help_text": "Autocomplete guides users through the available '/jira' slash commands.",
+            "placeholder": "",
+            "default": true,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "DisplaySubscriptionNameInNotifications",
+            "display_name": "Display subscription name in notifications:",
+            "type": "bool",
+            "help_text": "Display subscription name in post when a subscription posts to a channel",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "EncryptionKey",
+            "display_name": "At Rest Encryption Key:",
+            "type": "generated",
+            "help_text": "The encryption key used to encrypt stored API tokens.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "AdminAPIToken",
+            "display_name": "Admin API Token",
+            "type": "text",
+            "help_text": "Set this [API token](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/) to get notified for comment and issue created events when the user triggering the event is not connected to Jira. This is also used for setting up autolink in the plugin.\n **Note:** API token should be created using an admin Jira account. Otherwise, the notification will not be delivered for projects that the user cannot access and autolink will not work.",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "AdminEmail",
+            "display_name": "Admin Email",
+            "type": "text",
+            "help_text": "**Note:** Admin email is necessary to setup autolink for the Jira plugin and to to get notified for comment and issue created events when the user triggering the event is not connected to Jira",
+            "placeholder": "",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "ThreadedJiraCommentSubscriptionDuration",
+            "display_name": "Threaded Jira Comment Subscription Duration",
+            "type": "number",
+            "help_text": "Number of days Jira comments will be posted as threaded replies instead of a new post",
+            "placeholder": "30",
+            "default": "30",
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "TeamIDs",
+            "display_name": "Team List",
+            "type": "text",
+            "help_text": "Comma separated list of team name and IDs to be used for filtering subscriptions\n**Note:** Teams provided here will be used across all configured Jira instances",
+            "placeholder": "[team-1-name](team-1-id),[team-2-name](team-2-id)",
+            "default": "",
+            "hosting": "",
+            "secret": false
+          }
+        ],
+        "sections": null
+      }
+    },
+    "platforms": {
+      "linux-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.0.1-linux-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsRNeEACgkQ0bVLR6XO/sRC2w/+Mrm+YIuaOgPTTpn6eFsGNxfsujP39CpsTWzhmknJfeEynmSaf6Z9vB4ar+c2YoTrpaHa8tzrhz6J6780TEVEo6FYtqlzA6EZiMFtRUi4c8sdoFAl1On7M39vyypbLNwhRSyWKTHt+KSXkOIrt0pmMs8sO4YfUsWXYyBDj0xtVWTDHET17Ug+Wx6+K1yRFhs9Vvmx6jxOA9IvKSiixvkLQehgtmBGYRKB9dh9PCjX5oDuUQGcbRo3iI/Yjp++Dx3otlyQDyG1hF/Ehtp5eeK9mzST2yZLM9/2AcEHbz+7K0rBYcXyXoWi2RaEgMSkxKhj46PeJ+rQvLmO+QHFQ48T9NLDZ13o9Gp1/S/yM7y6oLUCHJahcFH93UMEpE0Z3EXIKvB3EtZ7M6w19ArW+68LO0Ygz0rHNboeEVuUIHBs3vZxnHB+wVmqW5K+ejf6s/bLGzXBxNN77WLmGw0qkm90vPabB5Wmd6eY+3W7jg4LsazxfomewM1Cra0reYAQE1wfnPkqvjgu40Gj/qf73ON/cqQ3GvlAfUYUmSsEzjNH3vS0KsPDkK0EN8kZA7Zy4sdsPrzz4wOdVAfUjJ4uQG+zLustINESdGIQeoAWHM/wSQSiXBb1/9XY0UJ2LJi3XObeSuFbW+rIk8TW18leacsOahf/PTbI/XgsrNvZzhocD4I="
+      },
+      "darwin-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.0.1-darwin-amd64.tar.gz",
+        "signature": "iQIyBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsRNeAACgkQ0bVLR6XO/sRG5w/45InPGx4CA3YmsCPFGnRGqh6j82pSJ/G0iXq5e+S2NHZRmydNC0E3z6bLuxha+FL/OpyddIFIgv/yrx74nbila5iolwt307AbW2zELBlVxAoGcmbiNccSD9e4d30TUpETsec4ELhfz6uGOcQmh5rIYa8hLrF2+9w1xCWuEr667Exa0gac33c6IgbFq7q16w0v8KpLdcinh78X/beA67sexxjf/r1kQwiMkXBgG3sODv7PM0xcZXT9ntVlgg9AMj832DaCoDASGUSBzJQppS3JU4Yel3k4435ScvHKOlr5eVLC253f+zetpifvN13P1XijZbI5d+eUOmaJSoAsqT2+aFchLwUc34OYsYmhD33wQCQQyg0dqecJMMYr5pfuj/m7spsQmydGghLmn525gKpgeq363beTjb+m6KYPf1Qk2Mjas923faCBxDY23KKQ2CEp1zw7BAtkt+T24iVH7AjVaNxtT+pvSEKPQSfBGeCm6ZviF+rY8CdpJ4L1k8VblgLpLXyvueHWfubZ3R3xsxvOfpaU4oUPZKZnIeaGSMZmTUUv00Yd/M8hyojLCObiBIcwxRocQyU6SDJeHQSONHJjVWGan0fWFob6+gpN1Vh58dNmcOuMvygrNXYD0GJXUMnH8zi6ergpFaYd9eKHzZALicqB549vw2mRtMabr6bpxw=="
+      },
+      "windows-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-jira-v5.0.1-windows-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmsRNeEACgkQ0bVLR6XO/sRAoQ//X+ecCNyhDQZfpjwV/tIgdDT5klcr07Fbo5dpXJ4dbAMWSaPTiQgsSU32QFZFfUG3oeOBrgWZ+VT68+IHSJ1lNv6TqZg3+PV662gHoe9CaOh64F05EstiJCV7HG7tbhCfjjptzTpTUAfIWJ/bTUrZsQW1+esvCieWVr+6efTd1UcFchg2TWSo81jKL1HF+zYbGjXFz0r6YYxgqMrCn1xWW5KdIuhcAKjd1d/PlDyGj3nA8M+bmVcwLdbjpcOS3ZjLtjRmxMcuJPJjgjUebXKFq0/8/kOiBOJc1GFHhwK7srQSdarzyjwLvJBg4CWnePgigSr8Zo58NMYeAFUEBQqjPvWNGLk552Dwpk+av2WNOTu354evfnTrAgF70bkojSygWnvDhY5z8DAXhmt4d9sonK5DaRSbZFer5m5PLhZdw02kyD7WqU0GKN6V9RKv+YUQ5lH+GcxZ1C+iqau92E3fOjXvIMG2USjaOIPm5mpk0W1twmCrVzpK+2jRGcdfcf/4HhHf0tIJ7qGbrJ6MNC9bw//HlI/Nju+Ey/bNqLN2KOEP/iu1uAQnH57GPkBfdZekohjWrmJ6r0hR9e1YMXUUg3BxJs8dFDLsRs7dbo0ImIa7pz/Y/H2xlMPuaWtvZKEoBHryXjTJNEg6pLmpXWEgqqJTg+dAKURyn9DlFOzaY/I="
+      }
+    },
+    "updated_at": "2026-12-03T09:29:49.585684Z"
   },
   {
     "homepage_url": "https://github.com/mattermost/mattermost-plugin-jira",
