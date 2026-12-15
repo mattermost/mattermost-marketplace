@@ -54454,6 +54454,166 @@
   {
     "homepage_url": "https://github.com/mattermost/mattermost-plugin-zoom",
     "icon_data": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTEyIiBoZWlnaHQ9IjkxMiIgdmlld0JveD0iMCAwIDkxMiA5MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjQ1NiIgY3k9IjQ1NiIgcj0iNDU2IiBmaWxsPSIjMkQ4Q0ZGIi8+CjxwYXRoIGQ9Ik0xOTkuNSAzNDkuMTI1QzE5OS41IDMzMy4zODUgMjEyLjI2IDMyMC42MjUgMjI4IDMyMC42MjVINDcwLjI1QzUyOS4yNzUgMzIwLjYyNSA1NzcuMTI1IDM2OC40NzUgNTc3LjEyNSA0MjcuNVY1NjIuODc1QzU3Ny4xMjUgNTc4LjYxNSA1NjQuMzY1IDU5MS4zNzUgNTQ4LjYyNSA1OTEuMzc1SDMwNi4zNzVDMjQ3LjM1IDU5MS4zNzUgMTk5LjUgNTQzLjUyNSAxOTkuNSA0ODQuNVYzNDkuMTI1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02NzYuODE1IDU4My44MjlMNjE4LjI5MyA1MzguNjUzQzYxNC43OTcgNTM1Ljk1NSA2MTIuNzUgNTMxLjc4OSA2MTIuNzUgNTI3LjM3M1Y0MTMuMTI3QzYxMi43NSA0MDguNzExIDYxNC43OTcgNDA0LjU0NSA2MTguMjkzIDQwMS44NDdMNjc2LjgxNSAzNTYuNjcxQzY4MS4zNDUgMzUyLjAxNiA2ODcuNjc5IDM0OS4xMjUgNjk0LjY4OCAzNDkuMTI1QzcwOC40NiAzNDkuMTI1IDcxOS42MjUgMzYwLjI5IDcxOS42MjUgMzc0LjA2MlY1NjYuNDM4QzcxOS42MjUgNTgwLjIxIDcwOC40NiA1OTEuMzc1IDY5NC42ODggNTkxLjM3NUM2ODcuNjc5IDU5MS4zNzUgNjgxLjM0NSA1ODguNDg0IDY3Ni44MTUgNTgzLjgyOVoiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=",
+    "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-zoom-v2.1.0.tar.gz",
+    "release_notes_url": "https://github.com/mattermost/mattermost-plugin-zoom/releases/tag/v2.1.0",
+    "hosting": "",
+    "author_type": "mattermost",
+    "release_stage": "production",
+    "enterprise": false,
+    "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmshZ1oACgkQ0bVLR6XO/sSvjw/+NgDmBvJHyJOcke+qnlhXanaru6mpdG93KHQgsEEn9upe1v0v7aQ1eHi3OpmonVsBYlxcgkVI1ScjpnjjZunm3+0KqNEcKp2R+pXjZAu+KB1WACcU/AQDT5aBtQHvK25bbC/x96i7CKjXdTUFIuARYFcfRrhAHo3Nvfe/HB3BSzhEXbFIr5Loo0GBgQjzQrsWavmn6kFkJKw7cMRSZ9+4vUpE0UueDzR8wqT05YsVy3gbWhcMC6kjCl9g7wzgfa227OkUXqWOdvIxWAArw6flK8/CMzVDkLxnajOeOGBDnWENRnvWIuA9A64jT5roKhrnesZLxRXl14dIBNDrEK7XipqCzvsE+nOu5THyT5RCRUWySG25uC8eJq61Ww300ivmYNGttm5fdfk3gjU7AmFLuIsEUEJqiymQwHAmK/YfsAYte8gLp6kWEphOqKRXqtSK2hYS/GxC/bC/6/N4URdLU97entHAMS0oJZI4jIemcXnWv72dpwG6aW3pNB3eV3LXNwdAbiM6PWTUF8+HCiGlNL++X3TfQawjZ6lTmsQslxonYwOMzT6G02UjutuH1O9DEgy5B43azdTmpm+19fmM5Byi018YB/Jtm4fNuL9lEQjB0n9BzrXrc+CZxc7mcV7tXlgus75aJmWAea9uyb6hEAf8p5/LST40ut5mkVOvTqA=",
+    "repo_name": "mattermost-plugin-zoom",
+    "manifest": {
+      "id": "zoom",
+      "name": "Zoom",
+      "description": "Zoom audio and video conferencing plugin for Mattermost.",
+      "homepage_url": "https://github.com/mattermost/mattermost-plugin-zoom",
+      "support_url": "https://github.com/mattermost/mattermost-plugin-zoom/issues",
+      "release_notes_url": "https://github.com/mattermost/mattermost-plugin-zoom/releases/tag/v2.1.0",
+      "icon_path": "assets/profile.svg",
+      "version": "2.1.0",
+      "min_server_version": "12.0.0",
+      "server": {
+        "executables": {
+          "darwin-amd64": "server/dist/plugin-darwin-amd64",
+          "darwin-arm64": "server/dist/plugin-darwin-arm64",
+          "linux-amd64": "server/dist/plugin-linux-amd64",
+          "linux-arm64": "server/dist/plugin-linux-arm64",
+          "windows-amd64": "server/dist/plugin-windows-amd64.exe"
+        },
+        "executable": ""
+      },
+      "webapp": {
+        "bundle_path": "webapp/dist/main.js"
+      },
+      "settings_schema": {
+        "header": "To set up this plugin you first need to create a Zoom App using a Zoom Administrator account. Visit the [documentation for configuration steps](https://mattermost.com/pl/mattermost-plugin-zoom).",
+        "footer": "",
+        "settings": [
+          {
+            "key": "ZoomURL",
+            "display_name": "Zoom URL:",
+            "type": "text",
+            "help_text": "The URL for a self-hosted private cloud or on-prem Zoom server. For example, https://yourzoom.com. Leave blank if you're using Zoom's vendor-hosted SaaS service.",
+            "placeholder": "https://zoom.us",
+            "default": null,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "ZoomAPIURL",
+            "display_name": "Zoom API URL:",
+            "type": "text",
+            "help_text": "The API URL for a self-hosted private cloud or on-prem Zoom server. For example, https://api.yourzoom.com/v2. Leave blank if you're using Zoom's vendor-hosted SaaS service.",
+            "placeholder": "https://api.zoom.us/v2",
+            "default": null,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "AccountLevelApp",
+            "display_name": "OAuth by Account Level App:",
+            "type": "bool",
+            "help_text": "When true, only an account administrator has to log in. The rest of the users will automatically use their Mattermost email to authenticate when starting meetings.",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "OAuthClientID",
+            "display_name": "Zoom OAuth Client ID:",
+            "type": "text",
+            "help_text": "The client ID for the OAuth app registered with Zoom. Leave blank if not using OAuth.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "OAuthClientSecret",
+            "display_name": "Zoom OAuth Client Secret:",
+            "type": "text",
+            "help_text": "The client secret for the OAuth app registered with Zoom. Leave blank if not using OAuth.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "EncryptionKey",
+            "display_name": "At Rest Token Encryption Key:",
+            "type": "generated",
+            "help_text": "The AES encryption key used to encrypt stored access tokens.",
+            "regenerate_help_text": "Regenerates the encryption key for Zoom OAuth token. Regenerating the key invalidates your existing Zoom OAuth.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "WebhookSecret",
+            "display_name": "Webhook Secret:",
+            "type": "generated",
+            "help_text": "The secret used to authenticate the webhook to Mattermost.",
+            "regenerate_help_text": "Regenerates the secret for the webhook URL endpoint. Regenerating the secret invalidates your existing Zoom plugin.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "ZoomWebhookSecret",
+            "display_name": "Zoom Webhook Secret:",
+            "type": "text",
+            "help_text": "Secret Token taken from Zoom's webhook configuration page. Required: webhook events are rejected while this is empty.",
+            "placeholder": "",
+            "default": null,
+            "hosting": "",
+            "secret": true
+          },
+          {
+            "key": "RestrictMeetingCreation",
+            "display_name": "Restrict Meeting Creation:",
+            "type": "bool",
+            "help_text": "Restrict user from creating meetings in public channels.",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          },
+          {
+            "key": "EnablePostingRecordingPassword",
+            "display_name": "Enable Posting Recording Password:",
+            "type": "bool",
+            "help_text": "When enabled, the recording password is posted to the channel alongside the recording link. This makes the password visible to all channel members and persisted in channel history and compliance exports. Only enable for channels where all members are trusted to access the recording.",
+            "placeholder": "",
+            "default": false,
+            "hosting": "",
+            "secret": false
+          }
+        ],
+        "sections": null
+      }
+    },
+    "platforms": {
+      "linux-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-zoom-v2.1.0-linux-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmshZ1kACgkQ0bVLR6XO/sRrsw/+KDo36FX8uYQExS8rqMk2RIJ0cUiY7kkhh9Xm0V5lVbXHb0XxZlbZ/P5W8n3jflt11HivQedsn8bMDa5NbkekrAG9HL0nA9arLGu6Pk6eVyI/SJPZSVZ0gHf83ppvrxkEw/AFBRdijOqRkf3Xh7bw6+APXhiFXDg0z3asZpHiAAVFH7+BmKyq4jXq7kkGw3W5nqUxXdY7knNMYxH4jNNkgpBBVERrJC26tTJuTBjauTIgI9TgafdYgV8ZnbJc2igQGWj2mccWtXNyroeynosV7FSEIUMaHFpt9ni7QdQqjzPKJ84umc75iXYJZhpONPyM1lexww8ANjjgrQkF6VcGvNInjWhnUaspqXHxjo8mSjwhwspyyL/Z3MnFvlyz6Adcr0qTYqEy/5ndHOg9x8HGPUgVi+ekg27ZrlJA4gpV70auIKUBmhx5EfUoEw+XMX6DbpzFr648f7J1ARaxds+w5H6eHbBwNb3EClW21/TK8keng8iKaQ9B3zGr0QgbRrFIzvUFRhGmNXE0WvoSFwvnqmj43xktZKHw3x92pRHdt/absAvUr74i5pS1XQ4V+b/pciiidqE7VKMi5xfHDoZzCFlVrm365dZi28l9uOnClZ0atoQzNI3uTsPhIkSBEBB80qVAnxoQk3/d3npv8e6sNwzrLYfDl0KKNemNrtbA3XY="
+      },
+      "darwin-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-zoom-v2.1.0-darwin-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmshZ1kACgkQ0bVLR6XO/sQpXA/8CldhNW7+DSGu5iyjAKbV0U+h1ulO54PhVOMEIuIf0qQrq/9pMJLuNpJMXjWZjSVLLvuCs5DCLjMZYmtk6hb+1KOA9iAXD7CjpYqUvJKLNjZYJ46qQJEKQciUmbe/xIYjXOG0pNLntln/K0HNg9opa/tykBbd9U7+9nOE5vaBPHLB61swB1mxgm3PnoiOXp1A/5st2Ay7dBAaH7K1Zs59Pc9E8YHR6RjYpIVEPaWxzO9kgl2eUUYXnLUiUeOsnNDFRFPAEjTb1WGrNf7L0KNkTDXM6UzVtahZBCie32Oj4DcFzb91IRFrzRH+QLYgSs4LDHGx9OVVNKo7/qewkapgtiJZlLgi/lVDLPDw0nK7s02PR2wlRQ20ltRj45dXd1YGnnlofUMrtgZOoqBgi5HhMhvME/DmK6MO496WEpyPFWOxKOxzr4OCl1Z/G/UXWx4smU6bKgjmkDOTD6hxgXsjG2h7Qdt1/K1q6Kh4IE2igRTSDNPQ/6rRWYcJWwirfHYDBIJLknDaWLSJJvkq1HJBNI+oZKVY7sOwb8JBSfDm96a4GWpGGmN5ly15z0obJFnBy6qI6stjvXV+OVxPHpw6r3sEQyUan5zItf0cz411s2XfBxJVaSqkE/sXGtuA/oWboRpHH53c7xRSEW388DWy/63nO8jdGzCTMMRhSsmmhE4="
+      },
+      "windows-amd64": {
+        "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-zoom-v2.1.0-windows-amd64.tar.gz",
+        "signature": "iQIzBAABCAAdFiEExViBuA9p6GO4WtXR0bVLR6XO/sQFAmshZ1kACgkQ0bVLR6XO/sS7nA/+IsBzDGLFLMQdgPGrFr5bl+Fwq3eRWCG1lGwx1Xu9ZlkXscyOsY3LxNv9YnvP7rTcfZcsCYzZWiSAYyRClroyZYdHuGTQyv4Z9f+AZdejFX63NhNAr3Agy9yCaRUGiSf7mymEcg5gw+oKFm/dSCZVubW574bq5PDypXomP3q9NnGgDF4EiPjAm0PDOitwsqwFUYW3ftg1RONUHS3dDfRJewBgOzzTz1OW6fNM6PSWBTQw69P377HrY6maNQKO9g1wt235lH4t+S79s4TuVFqda/kHoksHvfbGCam81N3Jh+BMk4TA+nrEQnsO2MbUzQn31tT14Uj78S1XPjoZ6B3gUK9Vv2vBJjlFyYeccadhsRqpb2p2Y7o/hwnLL78JdmpUrN5XhBN9ZcLgi/HDwRkoy7r1eI+vd1XZrS7L6JxwITwWhDmjjfnqnEc1NhfPL0V6Ill1RxlxkP2ZjNNe9niFaeYziU68aFTNtb3iOtu2ziO253d6A56bkzvZfL9DD8amX3bXqqEVWeLOVSRyDcAl9LLDes2miQdQoIRK6caPls6SCLKtLe4ZGTKpK9l5268q6xvJGx63c5xe9D9wxsNjdDcONvQQFhM9LhnuHqXWfV0Nlvop4DmGlPrjHQpUZ1okMiM4G51srSBW3Q+yFXZdwPS6hD1OewJD8NKuslTrtnA="
+      }
+    },
+    "updated_at": "2026-12-15T16:46:33.669587Z"
+  },
+  {
+    "homepage_url": "https://github.com/mattermost/mattermost-plugin-zoom",
+    "icon_data": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTEyIiBoZWlnaHQ9IjkxMiIgdmlld0JveD0iMCAwIDkxMiA5MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjQ1NiIgY3k9IjQ1NiIgcj0iNDU2IiBmaWxsPSIjMkQ4Q0ZGIi8+CjxwYXRoIGQ9Ik0xOTkuNSAzNDkuMTI1QzE5OS41IDMzMy4zODUgMjEyLjI2IDMyMC42MjUgMjI4IDMyMC42MjVINDcwLjI1QzUyOS4yNzUgMzIwLjYyNSA1NzcuMTI1IDM2OC40NzUgNTc3LjEyNSA0MjcuNVY1NjIuODc1QzU3Ny4xMjUgNTc4LjYxNSA1NjQuMzY1IDU5MS4zNzUgNTQ4LjYyNSA1OTEuMzc1SDMwNi4zNzVDMjQ3LjM1IDU5MS4zNzUgMTk5LjUgNTQzLjUyNSAxOTkuNSA0ODQuNVYzNDkuMTI1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02NzYuODE1IDU4My44MjlMNjE4LjI5MyA1MzguNjUzQzYxNC43OTcgNTM1Ljk1NSA2MTIuNzUgNTMxLjc4OSA2MTIuNzUgNTI3LjM3M1Y0MTMuMTI3QzYxMi43NSA0MDguNzExIDYxNC43OTcgNDA0LjU0NSA2MTguMjkzIDQwMS44NDdMNjc2LjgxNSAzNTYuNjcxQzY4MS4zNDUgMzUyLjAxNiA2ODcuNjc5IDM0OS4xMjUgNjk0LjY4OCAzNDkuMTI1QzcwOC40NiAzNDkuMTI1IDcxOS42MjUgMzYwLjI5IDcxOS42MjUgMzc0LjA2MlY1NjYuNDM4QzcxOS42MjUgNTgwLjIxIDcwOC40NiA1OTEuMzc1IDY5NC42ODggNTkxLjM3NUM2ODcuNjc5IDU5MS4zNzUgNjgxLjM0NSA1ODguNDg0IDY3Ni44MTUgNTgzLjgyOVoiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=",
     "download_url": "https://plugins.releases.mattermost.com/release/mattermost-plugin-zoom-v2.0.0.tar.gz",
     "release_notes_url": "https://github.com/mattermost/mattermost-plugin-zoom/releases/tag/v2.0.0",
     "hosting": "",
